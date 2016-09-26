@@ -1,9 +1,9 @@
-Requirement Set Name: name
+**Requirement Set Name:** User Profiles
 
-Description:
+**Description:**
 
 Type description here.
 
-Requirements
+**Requirements**
 
 List of requirement statements.
