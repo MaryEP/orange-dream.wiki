@@ -8,6 +8,6 @@ In order to deploy this site, it must conform to the requirements for our user p
 
 *Each user profile page must have a standalone HTML page.
 
-*Each user profile page must have a username.
+*Each user profile page must display a username.
 
 *Each user profile page must have a profile picture or profile picture placeholder.
