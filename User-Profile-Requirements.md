@@ -6,4 +6,6 @@ Type description here.
 
 **Requirements**
 
-List of requirement statements.
+*Each user profile page must have a standalone HTML page.
+*Each user profile page must have a username.
+*Each user profile page must have a profile picture or profile picture placeholder.
