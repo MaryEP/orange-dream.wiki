@@ -2,7 +2,7 @@
 
 **Description:**
 
-Type description here.
+In order to deploy this site, it must conform to the requirements for our user profiles.
 
 **Requirements**
 
