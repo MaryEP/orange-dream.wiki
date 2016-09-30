@@ -1,6 +1,6 @@
 Requirement Set Name: Content Presentation Requirements
 
-Description: Content presentation will give the user a consistent look and feel on the site to optimize their experience.
+Description: Content presentation will display a consistent look and feel on the site to optimize the user experience.
 
 Requirements:
 
